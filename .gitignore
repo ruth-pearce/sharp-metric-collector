@@ -1,0 +1,13 @@
+# ruth-pearce local ignores (67143d)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+*.log
+.coverage
+.mypy_cache/
